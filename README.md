@@ -4,7 +4,7 @@ A modern, interactive resume management platform that transforms how job seekers
 
 ![Google](images/image5.png)
 
-## 🎯 Project Overview
+## Project Overview
 
 RMS is an innovative approach to resume management that combines:
 - **Visual Organization**: Interactive graph interface for managing companies and job opportunities
@@ -12,13 +12,13 @@ RMS is an innovative approach to resume management that combines:
 - **AI-Powered Tailoring**: Generate customized resumes based on company and role requirements
 - **Streamlined Workflow**: From CV upload to tailored resume generation in just a few clicks
 
-### 👥 Team Members
+### Team Members
 - [Ye Chan Lin](https://github.com/yechanlin)
 - [Gaurav Kumar](https://github.com/Gaurav12058) 
 - [Don D. Le](https://github.com/hilbertcube)
 - [Johnny Duong](https://github.com/JohnnyD05)
 
-### 💡 Why RMS?
+### Why RMS?
 
 Traditional resume builders force users through complicated wizards and template selections when job seekers just want something simple and effective. Most tools focus on creating resumes from scratch rather than managing what you already have.
 
@@ -28,7 +28,7 @@ Traditional resume builders force users through complicated wizards and template
 - **Smart Tailoring**: Let AI handle the intelligent customization based on job requirements
 - **One Master Document**: Upload once, generate focused variations as needed
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 RMS/
@@ -57,7 +57,7 @@ RMS/
 └──  README.md              # Project documentation
 ```
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 ### Frontend Technologies
 - **React 18** - Modern UI framework with hooks and concurrent features
@@ -87,7 +87,7 @@ RMS/
 - **Python Decouple** - Environment configuration management
 - **PowerShell Scripts** - Windows automation and setup tools
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Python 3.9+** - Backend development
@@ -95,7 +95,7 @@ RMS/
 - **Git** - Version control
 - **PowerShell** (Windows) or **Bash** (Unix) - Script execution
 
-### 🎯 Quick Start (Recommended)
+### Quick Start (Recommended)
 
 #### For Windows Users:
 ```powershell
@@ -121,13 +121,13 @@ cd RMS
 ```
 
 **This will automatically:**
-- ✅ Install all Python and Node.js dependencies
-- ✅ Create and activate Python virtual environment
-- ✅ Run database migrations
-- ✅ Start Django backend on `http://localhost:8000`
-- ✅ Start React frontend on `http://localhost:3000`
+- Install all Python and Node.js dependencies
+- Create and activate Python virtual environment
+- Run database migrations
+- Start Django backend on `http://localhost:8000`
+- Start React frontend on `http://localhost:3000`
 
-### 🔧 Manual Setup (Development)
+### Manual Setup (Development)
 
 <details>
 <summary>Click to expand manual setup instructions</summary>
@@ -170,7 +170,7 @@ npm start
 
 </details>
 
-### 🔑 Environment Configuration
+### Environment Configuration
 
 Create a `.env` file in the `backend/` directory:
 ```env
@@ -183,47 +183,47 @@ SECRET_KEY=your_django_secret_key
 DEBUG=True
 ```
 
-### 🌐 Access Points
+### Access Points
 - **Frontend Application**: `http://localhost:3000`
 - **Backend API**: `http://localhost:8000`
 - **API Documentation**: `http://localhost:8000/api/`
 - **Django Admin**: `http://localhost:8000/admin/`
 
-## ✨ Features & Functionality
+## Features & Functionality
 
-### 🎨 Interactive Visual Interface
+### Interactive Visual Interface
 - **Node-Based Graph**: Intuitive drag-and-drop interface for managing companies and jobs
 - **Real-Time Updates**: All changes sync instantly with the backend database
 - **Smart Layout**: Automatic node positioning with manual adjustment capabilities
 - **Visual Relationships**: Clear connections between companies and their job openings
 
-### 📄 CV Management System
+### CV Management System
 - **Multi-Format Support**: Upload PDF, DOC, DOCX, or TXT files
 - **Text Extraction**: Automatic content parsing from uploaded documents
 - **Version Control**: Track different versions of your base CV
 - **File Management**: Secure storage with organized file structure
 
-### 🏢 Company & Job Organization
+### Company & Job Organization
 - **Company Profiles**: Store company information, descriptions, and multiple job openings
 - **Job Details**: Comprehensive job descriptions, requirements, and application status
 - **Bulk Operations**: Create, edit, and delete multiple entries efficiently
 - **Search & Filter**: Quickly find specific companies or positions
 
-### 🤖 AI-Powered Resume Tailoring
+### AI-Powered Resume Tailoring
 - **OpenAI Integration**: GPT-powered resume customization
 - **Anthropic Claude**: Alternative AI provider for diverse output styles
 - **Context-Aware Generation**: Tailors content based on specific job requirements
 - **Intelligent Formatting**: Maintains professional resume structure and formatting
 
-### 💾 Data Management
+### Data Management
 - **Persistent Storage**: SQLite database with PostgreSQL production support
 - **File Organization**: Structured media storage for CVs and generated resumes
 - **Backup Ready**: Easy data export and migration capabilities
 - **RESTful APIs**: Clean, documented API endpoints for all operations
 
-## � Development Status & Roadmap
+## Development Status & Roadmap
 
-### ✅ Completed Features
+### Completed Features
 
 #### Backend Infrastructure
 - **Complete Django REST API** with full CRUD operations
@@ -247,7 +247,7 @@ DEBUG=True
 - **Development Workflow** with hot-reload and debugging tools
 - **CORS Configuration** for seamless frontend-backend communication
 
-### 🔄 Current Development Phase
+### Current Development Phase
 
 #### AI Resume Generation (In Progress)
 - **OpenAI API Integration**: Connected and ready for resume tailoring
@@ -255,7 +255,7 @@ DEBUG=True
 - **Content Processing Pipeline**: Framework for intelligent text generation
 - **Template System**: Structure for maintaining resume formatting
 
-### 🎯 Upcoming Features
+### Upcoming Features
 
 #### Phase 1: AI Enhancement
 - [ ] **Smart Resume Tailoring**: AI-generated content based on job descriptions
@@ -275,7 +275,7 @@ DEBUG=True
 - [ ] **Performance Optimization**: Caching and background task processing
 - [ ] **Mobile Responsiveness**: Enhanced mobile and tablet experience
 
-### 📈 API Endpoints (Production Ready)
+### API Endpoints (Production Ready)
 
 #### Company Management
 - `GET /api/companies/` - List all companies
@@ -302,11 +302,11 @@ DEBUG=True
 - `GET /api/resumes/tailored/{id}/` - Retrieve generated resume
 - `GET /api/resumes/tailored/by_job/{job_id}/` - Get resumes for specific job
 
-## 🤝 Contributing
+## Contributing
 
 We welcome contributions from developers of all skill levels! Here's how you can help improve RMS:
 
-### 🔧 Development Workflow
+### Development Workflow
 1. **Fork the repository** and create your feature branch:
    ```bash
    git checkout -b feature/amazing-new-feature
@@ -342,7 +342,7 @@ We welcome contributions from developers of all skill levels! Here's how you can
 
 6. **Submit a Pull Request** with a clear description of your changes
 
-### 🎯 Areas for Contribution
+### Areas for Contribution
 - **AI Integration**: Enhance resume tailoring algorithms
 - **UI/UX Improvements**: Make the interface more intuitive
 - **Performance Optimization**: Database queries and frontend rendering
@@ -350,13 +350,13 @@ We welcome contributions from developers of all skill levels! Here's how you can
 - **Documentation**: API docs, user guides, and code comments
 - **Bug Fixes**: Check our Issues tab for reported bugs
 
-### 📝 Code Style Guidelines
+### Code Style Guidelines
 - **Python**: Black formatter, flake8 linter
 - **JavaScript/TypeScript**: Prettier formatter, ESLint
 - **Git Commits**: Use conventional commit messages
 - **Documentation**: Update README and API docs for new features
 
-## 📋 Testing
+## Testing
 
 ### Backend Testing
 ```bash
@@ -372,7 +372,7 @@ npm test                    # Run all tests
 npm test -- --coverage     # Run with coverage report
 ```
 
-## 🚀 Deployment
+## Deployment
 
 ### Development Deployment
 Use the provided scripts for local development:
@@ -391,27 +391,11 @@ Use the provided scripts for local development:
 4. **Use production server**: Gunicorn + Nginx configuration included
 5. **Deploy frontend**: `npm run build` for optimized React build
 
-## 📄 License
+## License
 
-This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
+This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details. Feel free to do anything.
 
-### MIT License Summary
-- ✅ **Commercial use** allowed
-- ✅ **Modification** allowed  
-- ✅ **Distribution** allowed
-- ✅ **Private use** allowed
-- ❌ **Liability** not provided
-- ❌ **Warranty** not provided
-
-## 🙏 Acknowledgments
-
-- **React Flow** team for the excellent graph visualization library
-- **Django REST Framework** community for robust API development tools
-- **Mantine** team for beautiful, accessible UI components
-- **OpenAI & Anthropic** for powerful AI text generation capabilities
-- **Tailwind CSS** for making styling fast and consistent
-
-## 📞 Support & Contact
+## Support & Contact
 
 - **GitHub Issues**: [Report bugs or request features](https://github.com/yechanlin/RMS/issues)
 - **Project Lead**: [Ye Chan Lin](https://github.com/yechanlin)
@@ -422,8 +406,8 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 <div align="center">
 
-**Built with ❤️ by the RMS Team**
+**Built by the RMS Team at UCLA**
 
-[⭐ Star this repo](https://github.com/yechanlin/RMS) | [🐛 Report Bug](https://github.com/yechanlin/RMS/issues) | [💡 Request Feature](https://github.com/yechanlin/RMS/issues)
+[Star this repo](https://github.com/yechanlin/RMS) | [Report Bug](https://github.com/yechanlin/RMS/issues) | [Request Feature](https://github.com/yechanlin/RMS/issues)
 
 </div>
